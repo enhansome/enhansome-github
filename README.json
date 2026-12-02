@@ -18,10 +18,10 @@
                 "language": null,
                 "license": "CC0-1.0",
                 "last_commit": "2026-11-24T22:37:32Z",
-                "open_issues": 18,
+                "open_issues": 19,
                 "owner": "github",
                 "repo": "gitignore",
-                "stars": 176498,
+                "stars": 176502,
                 "topics": [
                   "git",
                   "gitignore"
@@ -45,7 +45,7 @@
                 "open_issues": 51,
                 "owner": "tiimgreen",
                 "repo": "github-cheat-sheet",
-                "stars": 60722,
+                "stars": 60755,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -72,7 +72,7 @@
                 "open_issues": 2,
                 "owner": "phodal",
                 "repo": "github",
-                "stars": 11387,
+                "stars": 11393,
                 "topics": [
                   "book",
                   "books",
@@ -100,7 +100,7 @@
                 "open_issues": 6,
                 "owner": "xirong",
                 "repo": "my-git",
-                "stars": 7407,
+                "stars": 7408,
                 "topics": [
                   "ai-coding",
                   "ai-native-development",
@@ -157,7 +157,7 @@
                 "open_issues": 8,
                 "owner": "zhuangbiaowei",
                 "repo": "learn-with-open-source",
-                "stars": 1768,
+                "stars": 1769,
                 "topics": []
               },
               "first_seen": "2026-08-28T11:02:11.991Z"
@@ -269,7 +269,7 @@
                 "open_issues": 5,
                 "owner": "git-tips",
                 "repo": "tips",
-                "stars": 21724,
+                "stars": 21723,
                 "topics": [
                   "git",
                   "tips",
@@ -345,7 +345,7 @@
                 "open_issues": 0,
                 "owner": "doggy8088",
                 "repo": "Learn-Git-in-30-days",
-                "stars": 4525,
+                "stars": 4526,
                 "topics": []
               },
               "first_seen": "2026-08-28T11:02:11.991Z"
@@ -623,7 +623,7 @@
                 "open_issues": 96,
                 "owner": "pomber",
                 "repo": "git-history",
-                "stars": 13681,
+                "stars": 13682,
                 "topics": [
                   "animation",
                   "blame",
@@ -684,7 +684,7 @@
                 "open_issues": 43,
                 "owner": "unbug",
                 "repo": "codelf",
-                "stars": 14117,
+                "stars": 14115,
                 "topics": [
                   "atom-plugin",
                   "chrome-extension",
@@ -721,10 +721,10 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-10-26T23:52:47Z",
-                "open_issues": 88,
+                "open_issues": 89,
                 "owner": "hexojs",
                 "repo": "hexo",
-                "stars": 41785,
+                "stars": 41788,
                 "topics": [
                   "hacktoberfest",
                   "hexo",
@@ -748,8 +748,8 @@
                 "id": 32551735,
                 "language": "SCSS",
                 "license": "MIT",
-                "last_commit": "2026-11-29T05:36:06Z",
-                "open_issues": 7,
+                "last_commit": "2026-12-02T19:11:12Z",
+                "open_issues": 8,
                 "owner": "primer",
                 "repo": "css",
                 "stars": 13064,
@@ -780,8 +780,8 @@
                 "id": 20893207,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-24T16:18:12Z",
-                "open_issues": 4,
+                "last_commit": "2026-12-01T17:55:40Z",
+                "open_issues": 3,
                 "owner": "primer",
                 "repo": "octicons",
                 "stars": 8789,
@@ -1152,7 +1152,7 @@
                 "open_issues": 148,
                 "owner": "jonan",
                 "repo": "ForkHub",
-                "stars": 2802,
+                "stars": 2803,
                 "topics": [
                   "android",
                   "android-app",
@@ -1528,10 +1528,10 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-11-30T19:43:40Z",
-                "open_issues": 58,
+                "open_issues": 60,
                 "owner": "refined-github",
                 "repo": "refined-github",
-                "stars": 32562,
+                "stars": 32577,
                 "topics": [
                   "browser-extension",
                   "chrome-extension",
@@ -1560,7 +1560,7 @@
                 "open_issues": 2,
                 "owner": "ovity",
                 "repo": "octotree",
-                "stars": 23334,
+                "stars": 23337,
                 "topics": [
                   "browser-extension",
                   "chrome",
@@ -1673,7 +1673,7 @@
                 "open_issues": 9,
                 "owner": "gharlan",
                 "repo": "alfred-github-workflow",
-                "stars": 2917,
+                "stars": 2918,
                 "topics": [
                   "alfred",
                   "alfred-workflow",
@@ -1768,7 +1768,7 @@
                 "open_issues": 27,
                 "owner": "sindresorhus",
                 "repo": "notifier-for-github",
-                "stars": 1997,
+                "stars": 1998,
                 "topics": [
                   "browser-extension",
                   "chrome-extension",
@@ -1824,7 +1824,7 @@
                 "open_issues": 8,
                 "owner": "muan",
                 "repo": "github-gmail",
-                "stars": 1272,
+                "stars": 1271,
                 "topics": [
                   "browser-extension",
                   "chrome-extension",
@@ -1948,7 +1948,7 @@
                 "language": "Java",
                 "license": "MIT",
                 "last_commit": "2026-11-22T16:57:24Z",
-                "open_issues": 515,
+                "open_issues": 516,
                 "owner": "jenkinsci",
                 "repo": "git-plugin",
                 "stars": 698,
@@ -2637,7 +2637,7 @@
                 "open_issues": 21,
                 "owner": "jayphelps",
                 "repo": "git-blame-someone-else",
-                "stars": 11730,
+                "stars": 11731,
                 "topics": []
               },
               "first_seen": "2026-08-28T11:02:11.991Z"
@@ -2742,7 +2742,7 @@
                 "open_issues": 7,
                 "owner": "frostming",
                 "repo": "legit",
-                "stars": 5675,
+                "stars": 5677,
                 "topics": [
                   "cli",
                   "git",
@@ -2789,10 +2789,10 @@
                 "language": "Gherkin",
                 "license": "MIT",
                 "last_commit": "2026-12-01T14:33:40Z",
-                "open_issues": 60,
+                "open_issues": 61,
                 "owner": "git-town",
                 "repo": "git-town",
-                "stars": 3405,
+                "stars": 3407,
                 "topics": [
                   "command-line",
                   "git",
@@ -3108,10 +3108,10 @@
                 "language": "C",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-30T16:49:03Z",
-                "open_issues": 424,
+                "open_issues": 426,
                 "owner": "git",
                 "repo": "git",
-                "stars": 64586,
+                "stars": 64609,
                 "topics": [
                   "c",
                   "hacktoberfest",
@@ -3132,11 +3132,11 @@
                 "id": 72495579,
                 "language": "Go",
                 "license": "MIT",
-                "last_commit": "2026-12-01T11:18:07Z",
-                "open_issues": 2191,
+                "last_commit": "2026-12-02T20:58:37Z",
+                "open_issues": 2200,
                 "owner": "go-gitea",
                 "repo": "gitea",
-                "stars": 59399,
+                "stars": 59428,
                 "topics": [
                   "bitbucket",
                   "cicd",
@@ -3174,11 +3174,11 @@
                 "id": 16752620,
                 "language": "Go",
                 "license": "MIT",
-                "last_commit": "2026-11-26T18:22:11Z",
-                "open_issues": 763,
+                "last_commit": "2026-12-01T23:33:50Z",
+                "open_issues": 768,
                 "owner": "gogs",
                 "repo": "gogs",
-                "stars": 48020,
+                "stars": 48024,
                 "topics": [
                   "agent-orchestration",
                   "agentic-ai",
@@ -3214,7 +3214,7 @@
                 "open_issues": 36,
                 "owner": "gitlabhq",
                 "repo": "gitlabhq",
-                "stars": 24574,
+                "stars": 24575,
                 "topics": [
                   "gitlab",
                   "rails",
@@ -3239,7 +3239,7 @@
                 "open_issues": 369,
                 "owner": "git-up",
                 "repo": "GitUp",
-                "stars": 12180,
+                "stars": 12184,
                 "topics": []
               },
               "first_seen": "2026-08-28T11:02:11.991Z"
@@ -3256,8 +3256,8 @@
                 "id": 9350746,
                 "language": "Scala",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-01T07:29:15Z",
-                "open_issues": 325,
+                "last_commit": "2026-12-02T14:17:06Z",
+                "open_issues": 326,
                 "owner": "gitbucket",
                 "repo": "gitbucket",
                 "stars": 9432,
@@ -3404,7 +3404,7 @@
                 "open_issues": 55,
                 "owner": "pcottle",
                 "repo": "learnGitBranching",
-                "stars": 34274,
+                "stars": 34280,
                 "topics": []
               },
               "first_seen": "2026-08-28T11:02:11.991Z"
@@ -3421,7 +3421,7 @@
                 "id": 1219740,
                 "language": "CSS",
                 "license": "BSD-2-Clause",
-                "last_commit": "2026-12-01T10:57:25Z",
+                "last_commit": "2026-12-01T16:10:12Z",
                 "open_issues": 15,
                 "owner": "StylishThemes",
                 "repo": "GitHub-Dark",
@@ -3455,7 +3455,7 @@
                 "open_issues": 130,
                 "owner": "AGWA",
                 "repo": "git-crypt",
-                "stars": 10014,
+                "stars": 10015,
                 "topics": []
               },
               "first_seen": "2026-08-28T11:02:11.991Z"
@@ -3506,7 +3506,7 @@
                 "open_issues": 141,
                 "owner": "gitalk",
                 "repo": "gitalk",
-                "stars": 7152,
+                "stars": 7154,
                 "topics": [
                   "comment",
                   "github",
@@ -3534,7 +3534,7 @@
                 "open_issues": 48,
                 "owner": "Gazler",
                 "repo": "githug",
-                "stars": 6961,
+                "stars": 6962,
                 "topics": [
                   "git"
                 ]
@@ -3637,7 +3637,7 @@
                 "open_issues": 40,
                 "owner": "igrigorik",
                 "repo": "gharchive.org",
-                "stars": 3105,
+                "stars": 3106,
                 "topics": []
               },
               "first_seen": "2026-08-28T11:02:11.991Z"
@@ -3705,7 +3705,7 @@
                 "open_issues": 102,
                 "owner": "vdaubry",
                 "repo": "github-awards",
-                "stars": 1577,
+                "stars": 1576,
                 "topics": [
                   "github",
                   "language",
@@ -3930,8 +3930,8 @@
                 "id": 45854016,
                 "language": "Java",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T16:10:27Z",
-                "open_issues": 1,
+                "last_commit": "2026-12-02T19:36:54Z",
+                "open_issues": 0,
                 "owner": "tomasbjerre",
                 "repo": "git-changelog-lib",
                 "stars": 218,
@@ -4102,11 +4102,11 @@
                 "id": 10270722,
                 "language": "Go",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-12-01T14:30:51Z",
-                "open_issues": 29,
+                "last_commit": "2026-12-01T19:37:13Z",
+                "open_issues": 31,
                 "owner": "google",
                 "repo": "go-github",
-                "stars": 11351,
+                "stars": 11353,
                 "topics": [
                   "github",
                   "github-api",
@@ -4130,7 +4130,7 @@
                 "language": "C",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-29T19:19:28Z",
-                "open_issues": 624,
+                "open_issues": 631,
                 "owner": "libgit2",
                 "repo": "libgit2",
                 "stars": 10662,
@@ -4157,11 +4157,11 @@
                 "id": 3544490,
                 "language": "Python",
                 "license": "LGPL-3.0",
-                "last_commit": "2026-11-26T10:41:10Z",
-                "open_issues": 414,
+                "last_commit": "2026-12-02T21:09:43Z",
+                "open_issues": 416,
                 "owner": "PyGithub",
                 "repo": "PyGithub",
-                "stars": 7824,
+                "stars": 7826,
                 "topics": [
                   "github",
                   "github-api",
@@ -4183,11 +4183,11 @@
                 "id": 3544490,
                 "language": "Python",
                 "license": "LGPL-3.0",
-                "last_commit": "2026-11-26T10:41:10Z",
-                "open_issues": 414,
+                "last_commit": "2026-12-02T21:09:43Z",
+                "open_issues": 416,
                 "owner": "PyGithub",
                 "repo": "PyGithub",
-                "stars": 7824,
+                "stars": 7826,
                 "topics": [
                   "github",
                   "github-api",
@@ -4209,11 +4209,11 @@
                 "id": 3544490,
                 "language": "Python",
                 "license": "LGPL-3.0",
-                "last_commit": "2026-11-26T10:41:10Z",
-                "open_issues": 414,
+                "last_commit": "2026-12-02T21:09:43Z",
+                "open_issues": 416,
                 "owner": "PyGithub",
                 "repo": "PyGithub",
-                "stars": 7824,
+                "stars": 7826,
                 "topics": [
                   "github",
                   "github-api",
@@ -4229,7 +4229,7 @@
               "description": "git的node实现",
               "children": [],
               "repo_info": {
-                "archived": false,
+                "archived": true,
                 "description": "Native Node bindings to Git.",
                 "homepage": "https://www.nodegit.org/",
                 "id": 1383170,
@@ -4274,7 +4274,7 @@
                 "open_issues": 218,
                 "owner": "github-tools",
                 "repo": "github",
-                "stars": 3773,
+                "stars": 3772,
                 "topics": []
               },
               "first_seen": "2026-08-28T11:02:11.991Z"
@@ -4343,8 +4343,8 @@
                 "id": 1062237,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-06T11:56:07Z",
-                "open_issues": 192,
+                "last_commit": "2026-12-02T19:38:18Z",
+                "open_issues": 190,
                 "owner": "libgit2",
                 "repo": "pygit2",
                 "stars": 1737,
@@ -4371,7 +4371,7 @@
                 "open_issues": 38,
                 "owner": "jdalrymple",
                 "repo": "gitbeaker",
-                "stars": 1732,
+                "stars": 1733,
                 "topics": [
                   "api",
                   "browser",
@@ -4453,7 +4453,7 @@
                 "open_issues": 29,
                 "owner": "piotrmurach",
                 "repo": "github",
-                "stars": 1208,
+                "stars": 1207,
                 "topics": [
                   "api-client",
                   "api-navigation",
@@ -4827,7 +4827,7 @@
             "open_issues": 51,
             "owner": "tiimgreen",
             "repo": "github-cheat-sheet",
-            "stars": 60722,
+            "stars": 60755,
             "topics": [
               "awesome",
               "awesome-list",
@@ -4952,7 +4952,7 @@
             "open_issues": 0,
             "owner": "planetjekyll",
             "repo": "awesome-jekyll",
-            "stars": 590,
+            "stars": 591,
             "topics": []
           },
           "first_seen": "2026-08-28T11:02:11.991Z"
@@ -4962,7 +4962,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T15:36:45.042Z",
+    "last_updated": "2026-12-02T21:11:55.801Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome GitHub guides, articles, sites, tools, projects and resources.  收集这个列表，只是为了更好地使用GitHub,欢迎提交pr和issue。",
