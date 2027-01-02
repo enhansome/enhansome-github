@@ -35,15 +35,15 @@
 
 #### 通用教程
 
-* [gitignore](https://github.com/github/gitignore) ⭐ 176,502 | 🐛 19 | 📅 2026-11-24 - GitHub官方的.gitignore模板集合
-* [GitHub 秘籍](https://github.com/tiimgreen/github-cheat-sheet/blob/master/README.zh-cn.md) ⭐ 60,755 | 🐛 51 | 📅 2024-04-15 - 本书为 Github 中级教程，适用在 Github 上做开源项目、制作自己的博客和协同做项目的开发者。
-* [GitHub 漫游指南](https://github.com/phodal/github-roam) ⭐ 11,393 | 🐛 2 | 🌐 Rich Text Format | 📅 2024-08-24 - phodal的GitHub故事与教程
-* [Github全程指南-如何高效使用？](https://github.com/xirong/my-git/blob/master/how-to-use-github.md) ⭐ 7,408 | 🐛 6 | 🌐 HTML | 📅 2026-09-09 - 作为一名开发者，Github上面有很多东西值得关注学习，可是刚刚接触github，怎样一步步学习使用Github？怎样更高效的利用Github？
-* [Github MarkDown语法指南](https://github.com/guodongxiaren/README) ⭐ 7,067 | 🐛 55 | 📅 2025-11-24 - 使用Github必备
-* [learn-with-open-source](https://github.com/zhuangbiaowei/learn-with-open-source) ⭐ 1,769 | 🐛 8 | 🌐 Shell | 📅 2022-05-16 - 开放文档：《借助开源项目，学习软件开发》
-* [《Github 帮助文档》 中文翻译](https://github.com/waylau/github-help) ⭐ 841 | 🐛 0 | 📅 2022-03-03 - 包含了官方文档以及其他文章
-* [Github与Git简明教程](https://github.com/lavor-zl/Github-Git) ⭐ 95 | 🐛 1 | 📅 2016-10-31 - lavor-zl 编写
-* [open\_source\_analysis](https://github.com/zhuangbiaowei/open_source_analysis) ⭐ 22 | 🐛 0 | 📅 2015-05-28 -借助openhub.net分析开源项目，列举了开源历史上那些的成功项目
+* [gitignore](https://github.com/github/gitignore) ⭐ 177,713 | 🐛 27 | 📅 2026-12-31 - GitHub官方的.gitignore模板集合
+* [GitHub 秘籍](https://github.com/tiimgreen/github-cheat-sheet/blob/master/README.zh-cn.md) ⭐ 61,367 | 🐛 52 | 📅 2024-04-15 - 本书为 Github 中级教程，适用在 Github 上做开源项目、制作自己的博客和协同做项目的开发者。
+* [GitHub 漫游指南](https://github.com/phodal/github-roam) ⭐ 11,448 | 🐛 2 | 🌐 Rich Text Format | 📅 2024-08-24 - phodal的GitHub故事与教程
+* [Github全程指南-如何高效使用？](https://github.com/xirong/my-git/blob/master/how-to-use-github.md) ⭐ 7,403 | 🐛 7 | 🌐 HTML | 📅 2026-09-09 - 作为一名开发者，Github上面有很多东西值得关注学习，可是刚刚接触github，怎样一步步学习使用Github？怎样更高效的利用Github？
+* [Github MarkDown语法指南](https://github.com/guodongxiaren/README) ⭐ 7,065 | 🐛 55 | 📅 2025-11-24 - 使用Github必备
+* [learn-with-open-source](https://github.com/zhuangbiaowei/learn-with-open-source) ⭐ 1,768 | 🐛 8 | 🌐 Shell | 📅 2022-05-16 - 开放文档：《借助开源项目，学习软件开发》
+* [《Github 帮助文档》 中文翻译](https://github.com/waylau/github-help) ⭐ 842 | 🐛 0 | 📅 2022-03-03 - 包含了官方文档以及其他文章
+* [Github与Git简明教程](https://github.com/lavor-zl/Github-Git) ⭐ 96 | 🐛 1 | 📅 2016-10-31 - lavor-zl 编写
+* [open\_source\_analysis](https://github.com/zhuangbiaowei/open_source_analysis) ⭐ 21 | 🐛 0 | 📅 2015-05-28 -借助openhub.net分析开源项目，列举了开源历史上那些的成功项目
 * [github-guide](https://github.com/district10/github-guide) ⭐ 8 | 🐛 0 | 📅 2015-11-06 -  GitHub 使用指南
 * [GitHub Guides](https://guides.github.com/) - 官方的GitHub使用指引
 * [GotGitHub](http://www.worldhello.net/gotgithub/index.html) - 全面介绍 GitHub 网站的书
@@ -58,12 +58,12 @@
 
 #### Git使用
 
-* [git-tips](https://github.com/git-tips/tips) ⭐ 21,723 | 🐛 5 | 🌐 JavaScript | 📅 2026-10-31 - 最常用的Git的提示和技巧。
+* [git-tips](https://github.com/git-tips/tips) ⭐ 21,708 | 🐛 5 | 🌐 JavaScript | 📅 2026-10-31 - 最常用的Git的提示和技巧。
 * [git-recipes](https://github.com/geeeeeeeeek/git-recipes) ⚠️ Archived -高质量的Git中文教程，来自国外社区的优秀文章和个人实践
-* [git-style-guide](https://github.com/agis-/git-style-guide) ⭐ 5,101 | 🐛 0 | 📅 2022-09-26- git风格指南
+* [git-style-guide](https://github.com/agis-/git-style-guide) ⭐ 5,100 | 🐛 0 | 📅 2022-09-26- git风格指南
 * [30 天精通 Git 版本控管](https://github.com/doggy8088/Learn-Git-in-30-days/blob/master/zh-tw/README.md) ⭐ 4,526 | 🐛 0 | 🌐 HTML | 📅 2026-11-16
-* [progit2-zh](https://github.com/progit/progit2-zh) ⭐ 1,587 | 🐛 5 | 🌐 CSS | 📅 2026-11-28 - Pro Git，第二版，简体中文
-* [learn-git-basics](https://github.com/NataliaLKB/learn-git-basics) ⭐ 66 | 🐛 16 | 📅 2024-07-22 - git 指南
+* [progit2-zh](https://github.com/progit/progit2-zh) ⭐ 1,591 | 🐛 6 | 🌐 CSS | 📅 2026-12-31 - Pro Git，第二版，简体中文
+* [learn-git-basics](https://github.com/NataliaLKB/learn-git-basics) ⭐ 65 | 🐛 16 | 📅 2024-07-22 - git 指南
 * [Git 进阶技巧](https://github.com/xhacker/GitProTips/blob/master/zh_CN.md) ⭐ 56 | 🐛 1 | 📅 2017-01-03 - 适合了解 Git 的基本使用，知道 commit、push、pull，希望掌握 Git 更多功能的人阅读。
 * [工作中常用的Git命令行](https://github.com/DefaultYuan/Git-Pro) ⭐ 19 | 🐛 0 | 📅 2018-03-30 - 自己在工作中常用的Git命令行的小总结！
 * [Linus讲解git](https://www.youtube.com/watch?v=4XpnKHJAok8) - Google大会演讲，Linus介绍他创造git的原因，对比了git和svn。
@@ -107,14 +107,14 @@
 
 #### Travis CI
 
-* [learn-travis](https://github.com/dwyl/learn-travis) ⭐ 1,225 | 🐛 1 | 🌐 JavaScript | 📅 2022-03-24 - 一个对于node.js开发者快速入门的教程
+* [learn-travis](https://github.com/dwyl/learn-travis) ⭐ 1,224 | 🐛 1 | 🌐 JavaScript | 📅 2022-03-24 - 一个对于node.js开发者快速入门的教程
 * [为 iOS 建立 Travis CI](http://objccn.io/issue-6-5/) -在这篇文章中，我将向你展示如何一步步的在项目中集成 Travis。
 * [Travis Ci的最接底气的中文使用教程](http://www.jianshu.com/p/8308b8f08de9) -Travis Ci的中文文档太少了，于是作者写了一篇简洁的教程
 
 ### 文章
 
-* [亲爱的GitHub](https://github.com/dear-github/dear-github) ⭐ 5,162 | 🐛 278 | 📅 2020-11-20 - 致GitHub的一封公开信
-* [thank-you-github](https://github.com/thank-you-github/thank-you-github) ⭐ 1,994 | 🐛 34 | 📅 2024-05-11 - 一封从GitHub毕业的公开信
+* [亲爱的GitHub](https://github.com/dear-github/dear-github) ⭐ 5,161 | 🐛 278 | 📅 2020-11-20 - 致GitHub的一封公开信
+* [thank-you-github](https://github.com/thank-you-github/thank-you-github) ⭐ 1,991 | 🐛 34 | 📅 2024-05-11 - 一封从GitHub毕业的公开信
 * [git-commit-guide](https://github.com/bluejava/git-commit-guide) ⭐ 81 | 🐛 0 | 📅 2015-08-27 - git commit message 指南
 * [如何高效利用GitHub](http://www.yangzhiping.com/tech/github.html) - 本文尝试谈谈GitHub的文化、技巧与影响
 * [GitHub连击500天：让理想的编程成为习惯](https://www.phodal.com/blog/github-500-program-as-usual/) - phodal对于GitHub的看法
@@ -141,8 +141,8 @@
 
 #### 常用网站
 
-* [git-history](https://github.com/pomber/git-history) ⭐ 13,682 | 🐛 96 | 🌐 JavaScript | 📅 2024-10-10 - 这个工具可以非常形象地展示某个文件的提交历史，包括提交开发者的信息和时间，提交后文件的内容。
-* [jekyllthemes](https://github.com/mattvh/jekyllthemes) ⭐ 2,330 | 🐛 74 | 🌐 CSS | 📅 2024-07-10 - 一些好看的jekyll主题
+* [git-history](https://github.com/pomber/git-history) ⭐ 13,674 | 🐛 96 | 🌐 JavaScript | 📅 2024-10-10 - 这个工具可以非常形象地展示某个文件的提交历史，包括提交开发者的信息和时间，提交后文件的内容。
+* [jekyllthemes](https://github.com/mattvh/jekyllthemes) ⭐ 2,332 | 🐛 73 | 🌐 CSS | 📅 2024-07-10 - 一些好看的jekyll主题
 * [GitHub Trending](https://github.com/trending) - GitHub官方的仓库和开发者流行榜
 * [GitHub Resume](http://resume.github.io/) - 根据GitHub的信息生成简历
 * [GitBook](https://www.gitbook.com/) - Github上写书，发布到GitBook
@@ -157,23 +157,24 @@
 * [GitHub Ranking | GitHub Awards](http://github-awards.com/) - GitHub上程序员的排名网站，根据star
 * [github-battle](https://github-battle-2.firebaseapp.com/popular) - GitHub仓库排名
 * [githunt](https://kamranahmed.info/githunt/) - github每日排名
+* [HotRepo](https://hotrepo.ai/) - 发现 GitHub 项目
 
 #### Star管理
 
-* [CODELF](http://unbug.github.io/codelf/) - 基于Google Lovefiled，简洁快速，从开发者角度考虑，用完就走，不给开发者更多的管理负担。开源在GitHub上的链接[unbug/codelf](https://github.com/unbug/codelf) ⭐ 14,115 | 🐛 43 | 🌐 JavaScript | 📅 2025-06-06
+* [CODELF](http://unbug.github.io/codelf/) - 基于Google Lovefiled，简洁快速，从开发者角度考虑，用完就走，不给开发者更多的管理负担。开源在GitHub上的链接[unbug/codelf](https://github.com/unbug/codelf) ⭐ 14,097 | 🐛 43 | 🌐 JavaScript | 📅 2025-06-06
 * [Astral](http://astralapp.com/) - 功能更加简洁。感觉不方便的地方就是需要先添加tag，才能给项目添加tag。
 
 ### 工具
 
 #### 常用工具
 
-* [Hexo](https://github.com/hexojs/hexo) ⭐ 41,788 | 🐛 89 | 🌐 TypeScript | 📅 2026-10-26 - 通过Github Pages写博客的Node.js框架
-* [primer](https://github.com/primer/primer) ⭐ 13,064 | 🐛 8 | 🌐 SCSS | 📅 2026-12-02 -Primer 是 Github 工具包，用于 Github 前端设计。
-* [octicons](https://github.com/github/octicons) ⭐ 8,789 | 🐛 3 | 🌐 TypeScript | 📅 2026-12-01 - GitHub的 图标字体
-* [GitTorrent](https://github.com/cjb/GitTorrent) ⭐ 4,759 | 🐛 48 | 🌐 JavaScript | 📅 2020-07-29
-* [markdown-editor](https://github.com/jbt/markdown-editor) ⭐ 2,869 | 🐛 59 | 🌐 JavaScript | 📅 2020-05-06 - GitHub味道的markdown编辑器
+* [Hexo](https://github.com/hexojs/hexo) ⭐ 41,802 | 🐛 92 | 🌐 TypeScript | 📅 2026-12-29 - 通过Github Pages写博客的Node.js框架
+* [primer](https://github.com/primer/primer) ⭐ 13,074 | 🐛 11 | 🌐 SCSS | 📅 2026-12-30 -Primer 是 Github 工具包，用于 Github 前端设计。
+* [octicons](https://github.com/github/octicons) ⭐ 8,812 | 🐛 4 | 🌐 TypeScript | 📅 2026-12-28 - GitHub的 图标字体
+* [GitTorrent](https://github.com/cjb/GitTorrent) ⭐ 4,757 | 🐛 48 | 🌐 JavaScript | 📅 2020-07-29
+* [markdown-editor](https://github.com/jbt/markdown-editor) ⭐ 2,867 | 🐛 59 | 🌐 JavaScript | 📅 2020-05-06 - GitHub味道的markdown编辑器
 * [Classroom for GitHub](https://github.com/education/classroom) ⚠️ Archived - Classroom for GitHub 可以自动创建代码仓库和访问控制，可以让老师很方便的在 GitHub 上发布代码任务和收集作业。
-* [backup-utils](https://github.com/github/backup-utils) ⭐ 1,279 | 🐛 1 | 📅 2026-11-06 - backup-utils 是 Github 企业备份工具，它包括一些备份和恢复工具。这些备份工具实现了多项用于备份主机的高级功能，还原功能也已经包括在 GitHub Enterprise 中。
+* [backup-utils](https://github.com/github/backup-utils) ⭐ 1,284 | 🐛 1 | 📅 2026-11-06 - backup-utils 是 Github 企业备份工具，它包括一些备份和恢复工具。这些备份工具实现了多项用于备份主机的高级功能，还原功能也已经包括在 GitHub Enterprise 中。
 * [boennemann - badges](https://github.com/boennemann/badges) ⭐ 1,200 | 🐛 9 | 🌐 CoffeeScript | 📅 2019-04-05 - 各种徽章
 * [gistblog](https://github.com/jazzychad/gistblog) ⭐ 295 | 🐛 0 | 🌐 CSS | 📅 2014-08-04 -gistblog 是一个简单的 Node.js 应用，使用 Github 的认证系统和 gist 提供的后台存储来实现博客的功能。可使用 Markdown 编写博客。
 * [openspace](https://github.com/EverythingMe/openspace) ⭐ 76 | 🐛 5 | 🌐 JavaScript | 📅 2022-07-22 -Openspace 是一个用来将你在 Github 上的项目汇总显示在一个网页里的应用。
@@ -183,9 +184,9 @@
 
 #### 桌面工具
 
-* [gitee](https://github.com/Nightonke/Gitee) ⭐ 1,118 | 🐛 14 | 🌐 Swift | 📅 2017-10-12 - Gitee, OS X status bar application for Github 漂亮的GitHub数据统计工具，还有notifications功能
-* [git-dude](https://github.com/sickill/git-dude) ⭐ 937 | 🐛 4 | 🌐 Shell | 📅 2023-08-12 - git commit通知
-* [GithubPulse](https://github.com/tadeuzagallo/GithubPulse) ⭐ 536 | 🐛 9 | 🌐 JavaScript | 📅 2019-03-24 - OS X状态栏的APP，帮你记住你在GitHub每天的贡献
+* [gitee](https://github.com/Nightonke/Gitee) ⭐ 1,117 | 🐛 14 | 🌐 Swift | 📅 2017-10-12 - Gitee, OS X status bar application for Github 漂亮的GitHub数据统计工具，还有notifications功能
+* [git-dude](https://github.com/sickill/git-dude) ⭐ 938 | 🐛 4 | 🌐 Shell | 📅 2023-08-12 - git commit通知
+* [GithubPulse](https://github.com/tadeuzagallo/GithubPulse) ⭐ 537 | 🐛 9 | 🌐 JavaScript | 📅 2019-03-24 - OS X状态栏的APP，帮你记住你在GitHub每天的贡献
 * [GitHubFolderDownloader](https://github.com/VahidN/GitHubFolderDownloader) ⚠️ Archived - 可以下载一个仓库的单个文件夹的桌面工具
 * [ohmystar](http://www.ohmystarapp.com/) - Mac上管理你GitHub star的工具
 * [pophub](http://questbe.at/pophub/) - OS X状态栏的APP，显示GitHub 的activities
@@ -193,15 +194,15 @@
 #### App
 
 * [CodeHub](https://github.com/thedillonb/CodeHub) ⚠️ Archived [![GitHub stars](https://img.shields.io/github/stars/thedillonb/CodeHub.svg)]() - CodeHub是C#写的，它是iOS设备上最好的GitHub仓库浏览和维护工具。
-* [MVVMReactiveCocoa](https://github.com/leichunfeng/MVVMReactiveCocoa) ⭐ 3,678 | 🐛 42 | 🌐 Objective-C | 📅 2018-02-05 [![GitHub stars](https://img.shields.io/github/stars/leichunfeng/MVVMReactiveCocoa.svg)]() - GitBucket iOS App，一个GitHub第三方客户端
+* [MVVMReactiveCocoa](https://github.com/leichunfeng/MVVMReactiveCocoa) ⭐ 3,675 | 🐛 42 | 🌐 Objective-C | 📅 2018-02-05 [![GitHub stars](https://img.shields.io/github/stars/leichunfeng/MVVMReactiveCocoa.svg)]() - GitBucket iOS App，一个GitHub第三方客户端
 * [GitHawk](https://github.com/rnystrom/GitHawk) ⚠️ Archived [![GitHub stars](https://img.shields.io/github/stars/rnystrom/GitHawk.svg)]() - 针对 GitHub 项目的项目管理应用
-* [ForkHub](https://github.com/jonan/ForkHub) ⭐ 2,803 | 🐛 148 | 🌐 JavaScript | 📅 2022-03-19 [![GitHub stars](https://img.shields.io/github/stars/jonan/ForkHub.svg)]() - Android平台的GitHub客户端
-* [Monkey](https://github.com/coderyi/Monkey) ⭐ 1,776 | 🐛 2 | 🌐 Objective-C | 📅 2021-04-25 [![GitHub stars](https://img.shields.io/github/stars/coderyi/Monkey.svg)]() - Monkey是一个GitHub第三方iOS客户端，主要是用来展示GitHub上的开发者的排名，以及仓库的排名。
-* [react-native-gitfeed](https://github.com/xiekw2010/react-native-gitfeed) ⭐ 1,702 | 🐛 8 | 🌐 JavaScript | 📅 2017-04-13 [![GitHub stars](https://img.shields.io/github/stars/xiekw2010/react-native-gitfeed.svg)]() - 一个React Native写的Github客户端，支持iOS和Android
-* [GithubWidget](https://github.com/Nightonke/GithubWidget) ⭐ 703 | 🐛 15 | 🌐 Java | 📅 2020-11-07 [![GitHub stars](https://img.shields.io/github/stars/Nightonke/GithubWidget.svg)]() - 轻量级显示Github用户的贡献、星数、Follower数、热门仓库的App。
+* [ForkHub](https://github.com/jonan/ForkHub) ⭐ 2,808 | 🐛 149 | 🌐 JavaScript | 📅 2022-03-19 [![GitHub stars](https://img.shields.io/github/stars/jonan/ForkHub.svg)]() - Android平台的GitHub客户端
+* [Monkey](https://github.com/coderyi/Monkey) ⭐ 1,773 | 🐛 2 | 🌐 Objective-C | 📅 2021-04-25 [![GitHub stars](https://img.shields.io/github/stars/coderyi/Monkey.svg)]() - Monkey是一个GitHub第三方iOS客户端，主要是用来展示GitHub上的开发者的排名，以及仓库的排名。
+* [react-native-gitfeed](https://github.com/xiekw2010/react-native-gitfeed) ⭐ 1,701 | 🐛 8 | 🌐 JavaScript | 📅 2017-04-13 [![GitHub stars](https://img.shields.io/github/stars/xiekw2010/react-native-gitfeed.svg)]() - 一个React Native写的Github客户端，支持iOS和Android
+* [GithubWidget](https://github.com/Nightonke/GithubWidget) ⭐ 702 | 🐛 15 | 🌐 Java | 📅 2020-11-07 [![GitHub stars](https://img.shields.io/github/stars/Nightonke/GithubWidget.svg)]() - 轻量级显示Github用户的贡献、星数、Follower数、热门仓库的App。
 * [GithubTrends](https://github.com/laowch/GithubTrends) ⭐ 643 | 🐛 6 | 🌐 Java | 📅 2019-06-10 [![GitHub stars](https://img.shields.io/github/stars/laowch/GithubTrends.svg)]() - Material Design风格的查看GitHub仓库trending app
-* [GitHubContributionsiOS](https://github.com/JustinFincher/GitHubContributionsiOS) ⭐ 546 | 🐛 16 | 🌐 Objective-C | 📅 2024-02-05 [![GitHub stars](https://img.shields.io/github/stars/JustinFincher/GitHubContributionsiOS.svg)]() - 显示你的GitHub Contributions的Today Extension,App Store链接,[Contributions for GitHub](https://itunes.apple.com/us/app/contributions-for-github/id1153432612?l=zh\&ls=1\&mt=8)
-* [githot](https://github.com/andyiac/githot) ⭐ 375 | 🐛 1 | 🌐 Java | 📅 2023-12-26 [![GitHub stars](https://img.shields.io/github/stars/andyiac/githot.svg)]() - GitHot是一个Android App,用来发现世界上最流行的项目和人
+* [GitHubContributionsiOS](https://github.com/JustinFincher/GitHubContributionsiOS) ⭐ 545 | 🐛 16 | 🌐 Objective-C | 📅 2024-02-05 [![GitHub stars](https://img.shields.io/github/stars/JustinFincher/GitHubContributionsiOS.svg)]() - 显示你的GitHub Contributions的Today Extension,App Store链接,[Contributions for GitHub](https://itunes.apple.com/us/app/contributions-for-github/id1153432612?l=zh\&ls=1\&mt=8)
+* [githot](https://github.com/andyiac/githot) ⭐ 374 | 🐛 1 | 🌐 Java | 📅 2023-12-26 [![GitHub stars](https://img.shields.io/github/stars/andyiac/githot.svg)]() - GitHot是一个Android App,用来发现世界上最流行的项目和人
 * [RepoStumble](https://github.com/thedillonb/RepoStumble) ⭐ 153 | 🐛 6 | 🌐 C# | 📅 2018-04-15 [![GitHub stars](https://img.shields.io/github/stars/thedillonb/RepoStumble.svg)]() - 查看GitHub仓库的手机客户端
 * [github](https://github.com/seasonfif/github) ⭐ 120 | 🐛 23 | 📅 2017-04-20 [![GitHub stars](https://img.shields.io/github/stars/seasonfif/github.svg)]() - github第三方Android客户端（适配Material Design）
 * [igithub](https://github.com/schacon/igithub) ⭐ 106 | 🐛 1 | 🌐 Objective-C | 📅 2010-06-22 [![GitHub stars](https://img.shields.io/github/stars/schacon/igithub.svg)]() - github 的iPhone端
@@ -213,29 +214,29 @@
 
 #### 小程序
 
-* [Gitter](https://github.com/huangjianke/Gitter) ⭐ 3,677 | 🐛 23 | 🌐 JavaScript | 📅 2021-08-10 - GitHub小程序客户端
+* [Gitter](https://github.com/huangjianke/Gitter) ⭐ 3,680 | 🐛 23 | 🌐 JavaScript | 📅 2021-08-10 - GitHub小程序客户端
 
 #### 插件
 
-* [refined-github](https://github.com/sindresorhus/refined-github) ⭐ 32,577 | 🐛 60 | 🌐 TypeScript | 📅 2026-11-30 - chrome插件，简化你的github，增加了一些可用的功能
-* [octotree](https://github.com/buunguyen/octotree) ⭐ 23,337 | 🐛 2 | 🌐 JavaScript | 📅 2024-06-06 -浏览器扩展，树状格式显示GitHub的代码
-* [vim-gitgutter](https://github.com/airblade/vim-gitgutter) ⭐ 8,517 | 🐛 2 | 🌐 Vim Script | 📅 2026-07-21 - git的vim 插件
-* [octo-linker](https://github.com/octo-linker/chrome-extension) ⭐ 5,397 | 🐛 62 | 🌐 HTML | 📅 2023-10-02 - 这款谷歌 Chrome 扩展允许您轻松地浏览 GitHub.com 上的文件和包。
-* [OctoLinker](https://github.com/OctoLinker/OctoLinker) ⭐ 5,397 | 🐛 62 | 🌐 HTML | 📅 2023-10-02 - 浏览器插件，作用主要是可以跳转到导入的库代码中
-* [alfred-github-workflow](https://github.com/gharlan/alfred-github-workflow) ⭐ 2,918 | 🐛 9 | 🌐 PHP | 📅 2026-11-18 - Alfred 2上使用GitHub命令
-* [sublime-text-git](https://github.com/kemayo/sublime-text-git) ⭐ 2,811 | 🐛 209 | 🌐 Python | 📅 2024-06-13 - sublime的git插件
+* [refined-github](https://github.com/sindresorhus/refined-github) ⭐ 32,695 | 🐛 28 | 🌐 TypeScript | 📅 2027-01-01 - chrome插件，简化你的github，增加了一些可用的功能
+* [octotree](https://github.com/buunguyen/octotree) ⭐ 23,360 | 🐛 1 | 🌐 JavaScript | 📅 2024-06-06 -浏览器扩展，树状格式显示GitHub的代码
+* [vim-gitgutter](https://github.com/airblade/vim-gitgutter) ⭐ 8,503 | 🐛 4 | 🌐 Vim Script | 📅 2026-07-21 - git的vim 插件
+* [octo-linker](https://github.com/octo-linker/chrome-extension) ⭐ 5,393 | 🐛 63 | 🌐 HTML | 📅 2023-10-02 - 这款谷歌 Chrome 扩展允许您轻松地浏览 GitHub.com 上的文件和包。
+* [OctoLinker](https://github.com/OctoLinker/OctoLinker) ⭐ 5,393 | 🐛 63 | 🌐 HTML | 📅 2023-10-02 - 浏览器插件，作用主要是可以跳转到导入的库代码中
+* [alfred-github-workflow](https://github.com/gharlan/alfred-github-workflow) ⭐ 2,917 | 🐛 10 | 🌐 PHP | 📅 2026-11-18 - Alfred 2上使用GitHub命令
+* [sublime-text-git](https://github.com/kemayo/sublime-text-git) ⭐ 2,809 | 🐛 209 | 🌐 Python | 📅 2024-06-13 - sublime的git插件
 * [Visual Studio](https://github.com/github/VisualStudio) ⚠️ Archived - 有关GitHub的Visual Studio插件
-* [git-draw](https://github.com/ben174/git-draw) ⭐ 2,161 | 🐛 9 | 🌐 JavaScript | 📅 2018-06-15 - 谷歌 Chrome 扩展，给GitHub提交历史画个画
-* [notifier-for-github-chrome](https://github.com/sindresorhus/notifier-for-github-chrome) ⭐ 1,998 | 🐛 27 | 🌐 JavaScript | 📅 2025-06-25 - 一个浏览器扩展，它能显示 Github 通知的未读数量
+* [git-draw](https://github.com/ben174/git-draw) ⭐ 2,160 | 🐛 9 | 🌐 JavaScript | 📅 2018-06-15 - 谷歌 Chrome 扩展，给GitHub提交历史画个画
+* [notifier-for-github-chrome](https://github.com/sindresorhus/notifier-for-github-chrome) ⭐ 2,002 | 🐛 27 | 🌐 JavaScript | 📅 2025-06-25 - 一个浏览器扩展，它能显示 Github 通知的未读数量
 * [github-hovercard](https://github.com/Justineo/github-hovercard) ⚠️ Archived - GitHub Hovercard 是一个浏览器扩展，实现了展示用户在 Github 上信息的信息卡功能，支持 Firefox 和 Chrome 浏览器。
-* [github-gmail](https://github.com/muan/github-gmail) ⭐ 1,271 | 🐛 8 | 🌐 JavaScript | 📅 2022-08-28 - 在Gmail内快速打开GitHub的通知
-* [git-time-machine](https://github.com/littlebee/git-time-machine) ⭐ 1,105 | 🐛 44 | 🌐 CoffeeScript | 📅 2021-08-01 - atom插件查看提交历史
+* [github-gmail](https://github.com/muan/github-gmail) ⭐ 1,282 | 🐛 8 | 🌐 JavaScript | 📅 2022-08-28 - 在Gmail内快速打开GitHub的通知
+* [git-time-machine](https://github.com/littlebee/git-time-machine) ⭐ 1,106 | 🐛 44 | 🌐 CoffeeScript | 📅 2021-08-01 - atom插件查看提交历史
 * [github-awesome-autocomplete](https://github.com/algolia/github-awesome-autocomplete) ⚠️ Archived - 谷歌Chrome和Safari以及Firefox扩展，在GitHub的搜索栏加入自动补全功能
 * [octohint](https://github.com/pd4d10/octohint) ⭐ 967 | 🐛 14 | 🌐 TypeScript | 📅 2024-09-07 - 可以帮助阅读代码时候，搜索定位同个变量出现的位置
-* [GitDiff](https://github.com/johnno1962/GitDiff) ⭐ 888 | 🐛 0 | 🌐 Objective-C | 📅 2022-03-18 - Xcode插件
-* [git-plugin](https://github.com/jenkinsci/git-plugin) ⭐ 698 | 🐛 516 | 🌐 Java | 📅 2026-11-22 - jenkins的git插件
-* [lovely-forks](https://github.com/musically-ut/lovely-forks) ⭐ 680 | 🐛 16 | 🌐 JavaScript | 📅 2026-10-23 - 谷歌Chrome扩展，显示fork你仓库中star最多的
-* [GifHub](https://github.com/DrewML/GifHub) ⭐ 653 | 🐛 11 | 🌐 JavaScript | 📅 2017-02-03 - 谷歌Chrome扩展，GifHub一个往GitHub评论里边插入Gif动画的Chrome插件
+* [GitDiff](https://github.com/johnno1962/GitDiff) ⭐ 887 | 🐛 0 | 🌐 Objective-C | 📅 2022-03-18 - Xcode插件
+* [git-plugin](https://github.com/jenkinsci/git-plugin) ⭐ 699 | 🐛 523 | 🌐 Java | 📅 2026-12-31 - jenkins的git插件
+* [lovely-forks](https://github.com/musically-ut/lovely-forks) ⭐ 682 | 🐛 16 | 🌐 JavaScript | 📅 2026-10-23 - 谷歌Chrome扩展，显示fork你仓库中star最多的
+* [GifHub](https://github.com/DrewML/GifHub) ⭐ 654 | 🐛 11 | 🌐 JavaScript | 📅 2017-02-03 - 谷歌Chrome扩展，GifHub一个往GitHub评论里边插入Gif动画的Chrome插件
 * [github-canned-responses](https://github.com/notwaldorf/github-canned-responses) ⭐ 368 | 🐛 0 | 🌐 JavaScript | 📅 2017-12-05 - 谷歌Chrome扩展，评论pr或者issue的时候有一些可选项
 * [chrome-github-mate](https://github.com/rubyerme/chrome-github-mate) ⭐ 361 | 🐛 14 | 🌐 JavaScript | 📅 2022-02-14 - 谷歌Chrome扩展，下载单个文件
 * [hide-files-on-github](https://github.com/sindresorhus/hide-files-on-github) ⚠️ Archived - 谷歌Chrome和Opera扩展，隐藏点文件
@@ -249,7 +250,7 @@
 * [github-highlight-selected](https://github.com/Nuclides/github-highlight-selected) ⭐ 144 | 🐛 3 | 🌐 JavaScript | 📅 2019-10-08 - 谷歌Chrome和Safari扩展，代码高亮，看起来像sublime
 * [GitHubinator](https://github.com/ehamiter/GitHubinator) ⭐ 135 | 🐛 4 | 🌐 Python | 📅 2025-01-28 - sublime插件，显示选中文本上的远程GitHub仓库
 * [github-integration-plugin](https://github.com/KostyaSha/github-integration-plugin) ⭐ 104 | 🐛 82 | 🌐 Java | 📅 2026-09-24 - Jenkins的GitHub集成插件
-* [github-oauth-plugin](https://github.com/jenkinsci/github-oauth-plugin) ⭐ 103 | 🐛 11 | 🌐 Java | 📅 2026-11-22 - jenkins的github oauth登录插件
+* [github-oauth-plugin](https://github.com/jenkinsci/github-oauth-plugin) ⭐ 103 | 🐛 44 | 🌐 Java | 📅 2027-01-01 - jenkins的github oauth登录插件
 * [open-on-github](https://github.com/atom/open-on-github) ⚠️ Archived - atom插件，打开文件在github.com
 * [github-sublime-theme](https://github.com/AlexanderEkdahl/github-sublime-theme) ⭐ 74 | 🐛 2 | 📅 2025-08-19 - GitHub Sublime 主题
 * [github-ast-viewer](https://github.com/lukehorvat/github-ast-viewer) ⚠️ Archived - 谷歌Chrome扩展，增加代码的抽象语法树
@@ -264,19 +265,19 @@
 #### 命令行
 
 * [gitflow](https://github.com/nvie/gitflow) ⚠️ Archived
-* [hub](https://github.com/github/hub) ⭐ 22,957 | 🐛 294 | 🌐 Go | 📅 2024-02-02 - github官方出品的命令行工具，让你更好地使用github
-* [git-blame-someone-else](https://github.com/jayphelps/git-blame-someone-else) ⭐ 11,731 | 🐛 21 | 🌐 Shell | 📅 2023-12-04 - 吐槽别人的烂代码
-* [gitsome](https://github.com/donnemartin/gitsome/) ⭐ 7,689 | 🐛 66 | 🌐 Python | 📅 2024-02-08 - supercharged Github Client
-* [gitsome](https://github.com/donnemartin/gitsome) ⭐ 7,689 | 🐛 66 | 🌐 Python | 📅 2024-02-08 - Git/GitHub命令行工具
-* [legit](https://github.com/kennethreitz/legit) ⭐ 5,677 | 🐛 7 | 🌐 Python | 📅 2026-11-20 - 灵感来自于github for mac的git 命令行工具
-* [git-fire](https://github.com/qw3rtman/git-fire) ⭐ 4,540 | 🐛 15 | 🌐 Shell | 📅 2022-03-02 - 紧急情况下保存代码
-* [git-town](https://github.com/Originate/git-town) ⭐ 3,407 | 🐛 61 | 🌐 Gherkin | 📅 2026-12-01
-* [git-sweep](https://github.com/arc90/git-sweep) ⭐ 2,732 | 🐛 45 | 🌐 Python | 📅 2023-10-01 - git命令行工具，帮助你清理已经merge到master的分支
+* [hub](https://github.com/github/hub) ⭐ 22,941 | 🐛 295 | 🌐 Go | 📅 2024-02-02 - github官方出品的命令行工具，让你更好地使用github
+* [git-blame-someone-else](https://github.com/jayphelps/git-blame-someone-else) ⭐ 11,743 | 🐛 21 | 🌐 Shell | 📅 2023-12-04 - 吐槽别人的烂代码
+* [gitsome](https://github.com/donnemartin/gitsome/) ⭐ 7,685 | 🐛 66 | 🌐 Python | 📅 2024-02-08 - supercharged Github Client
+* [gitsome](https://github.com/donnemartin/gitsome) ⭐ 7,685 | 🐛 66 | 🌐 Python | 📅 2024-02-08 - Git/GitHub命令行工具
+* [legit](https://github.com/kennethreitz/legit) ⭐ 5,676 | 🐛 7 | 🌐 Python | 📅 2026-11-20 - 灵感来自于github for mac的git 命令行工具
+* [git-fire](https://github.com/qw3rtman/git-fire) ⭐ 4,541 | 🐛 15 | 🌐 Shell | 📅 2022-03-02 - 紧急情况下保存代码
+* [git-town](https://github.com/Originate/git-town) ⭐ 3,425 | 🐛 57 | 🌐 Gherkin | 📅 2026-12-30
+* [git-sweep](https://github.com/arc90/git-sweep) ⭐ 2,746 | 🐛 46 | 🌐 Python | 📅 2023-10-01 - git命令行工具，帮助你清理已经merge到master的分支
 * [node-gh](https://github.com/node-gh/gh) ⚠️ Archived -Node GH 是基于 Node.js 编写的 Github 命令行工具。
-* [git-subtree](https://github.com/apenwarr/git-subtree) ⭐ 1,385 | 🐛 8 | 🌐 Shell | 📅 2017-07-20
+* [git-subtree](https://github.com/apenwarr/git-subtree) ⭐ 1,385 | 🐛 7 | 🌐 Shell | 📅 2017-07-20
 * [git-scribe](https://github.com/schacon/git-scribe) ⭐ 1,349 | 🐛 23 | 🌐 XSLT | 📅 2023-10-12 - 写电子书的命令行工具
-* [github-gem](https://github.com/defunkt/github-gem) ⭐ 1,132 | 🐛 80 | 🌐 Ruby | 📅 2024-04-01 - github命令行工具
-* [github-email](https://github.com/paulirish/github-email) ⭐ 1,013 | 🐛 4 | 🌐 Shell | 📅 2020-08-31 - 获取用户的邮箱
+* [github-gem](https://github.com/defunkt/github-gem) ⭐ 1,133 | 🐛 80 | 🌐 Ruby | 📅 2024-04-01 - github命令行工具
+* [github-email](https://github.com/paulirish/github-email) ⭐ 1,010 | 🐛 4 | 🌐 Shell | 📅 2020-08-31 - 获取用户的邮箱
 * [git-sh](https://github.com/rtomayko/git-sh) ⚠️ Archived - 适合git的bash工作环境
 * [gh](https://github.com/jingweno/gh) ⭐ 717 | 🐛 15 | 🌐 Go | 📅 2022-10-07 -gh 是一个用 Go 语言开发的 Github 命令行客户端。
 * [git-smart](https://github.com/geelen/git-smart) ⭐ 441 | 🐛 24 | 🌐 Ruby | 📅 2026-02-09
@@ -287,14 +288,14 @@
 
 #### Git平台与工具
 
-* [git](https://github.com/git/git) ⭐ 64,609 | 🐛 426 | 🌐 C | 📅 2026-11-30 - git源码
-* [gitea](https://github.com/go-gitea/gitea) ⭐ 59,428 | 🐛 2,200 | 🌐 Go | 📅 2026-12-02 - Gitea的首要目标是创建一个极易安装，运行非常快速，安装和使用体验良好的自建 Git 服务。
-* [gogs](https://github.com/gogits/gogs) ⭐ 48,024 | 🐛 768 | 🌐 Go | 📅 2026-12-01 - Gogs (Go Git Service) 是一款极易搭建的自助 Git 服务，由[无闻](https://github.com/Unknwon)编写并开源在GitHub。
-* [gitlab](https://about.gitlab.com/gitlab-com/) - GitLab 是一个用于仓库管理系统的开源项目，地址在[gitlabhq](https://github.com/gitlabhq/gitlabhq) ⭐ 24,575 | 🐛 36 | 🌐 Ruby | 📅 2026-10-23
-* [GitUp](https://github.com/git-up/GitUp) ⭐ 12,184 | 🐛 369 | 🌐 Objective-C | 📅 2026-10-08 - Objective-C编写的Mac上的Git客户端
-* [gitbucket](https://github.com/gitbucket/gitbucket) ⭐ 9,432 | 🐛 326 | 🌐 Scala | 📅 2026-12-02 - Scala编写的开源Git平台，扩展性好，兼容GitHub
+* [git](https://github.com/git/git) ⭐ 65,078 | 🐛 426 | 🌐 C | 📅 2026-12-25 - git源码
+* [gitea](https://github.com/go-gitea/gitea) ⭐ 59,983 | 🐛 2,194 | 🌐 Go | 📅 2027-01-02 - Gitea的首要目标是创建一个极易安装，运行非常快速，安装和使用体验良好的自建 Git 服务。
+* [gogs](https://github.com/gogits/gogs) ⭐ 48,107 | 🐛 789 | 🌐 Go | 📅 2027-01-01 - Gogs (Go Git Service) 是一款极易搭建的自助 Git 服务，由[无闻](https://github.com/Unknwon)编写并开源在GitHub。
+* [gitlab](https://about.gitlab.com/gitlab-com/) - GitLab 是一个用于仓库管理系统的开源项目，地址在[gitlabhq](https://github.com/gitlabhq/gitlabhq) ⭐ 24,539 | 🐛 43 | 🌐 Ruby | 📅 2026-10-23
+* [GitUp](https://github.com/git-up/GitUp) ⭐ 12,208 | 🐛 375 | 🌐 Objective-C | 📅 2026-12-07 - Objective-C编写的Mac上的Git客户端
+* [gitbucket](https://github.com/gitbucket/gitbucket) ⭐ 9,433 | 🐛 328 | 🌐 Scala | 📅 2026-12-31 - Scala编写的开源Git平台，扩展性好，兼容GitHub
 * [svn2git](https://github.com/nirvdrum/svn2git) ⭐ 2,133 | 🐛 203 | 🌐 Ruby | 📅 2024-08-12 - ruby 实现的迁移svn工程到git
-* [gitx](https://github.com/pieter/gitx) ⭐ 1,769 | 🐛 8 | 🌐 Objective-C | 📅 2022-07-25 - Mac平台上的Git GUI客户端
+* [gitx](https://github.com/pieter/gitx) ⭐ 1,768 | 🐛 8 | 🌐 Objective-C | 📅 2022-07-25 - Mac平台上的Git GUI客户端
 * [gity](https://github.com/beheadedmyway/gity) ⭐ 378 | 🐛 13 | 🌐 Objective-C | 📅 2013-07-01 - mac的git客户端
 * [stupidgit](https://github.com/gyim/stupidgit) ⭐ 49 | 🐛 1 | 🌐 Python | 📅 2012-01-05 - python编写的git的跨平台GUI
 * [sourcetree](https://www.atlassian.com/software/sourcetree) - Windows 和Mac OS X 下免费的 Git客户端
@@ -303,31 +304,31 @@
 
 #### 项目
 
-* [resume.github.com](https://github.com/resume/resume.github.com) ⭐ 62,910 | 🐛 79 | 🌐 JavaScript | 📅 2023-02-15 - 根据用户的github信息生成简历
-* [learnGitBranching](https://github.com/pcottle/learnGitBranching) ⭐ 34,280 | 🐛 55 | 🌐 JavaScript | 📅 2026-11-30 - 学习git的可视化工具
-* [GitHub-Dark](https://github.com/StylishThemes/GitHub-Dark) ⭐ 10,022 | 🐛 15 | 🌐 CSS | 📅 2026-12-01 - 黑色的GitHub网站风格
-* [git-crypt](https://github.com/AGWA/git-crypt) ⭐ 10,015 | 🐛 130 | 🌐 C++ | 📅 2025-09-24 - git加密
-* [gitfiti](https://github.com/gelstudios/gitfiti) ⭐ 8,450 | 🐛 19 | 🌐 Python | 📅 2024-10-28 - 滥用github提交历史
-* [gitalk](https://github.com/gitalk/gitalk) ⭐ 7,154 | 🐛 141 | 🌐 TypeScript | 📅 2026-10-19 - Gitalk 是一个基于 Github Issue 和 Preact 开发的评论插件。
-* [githug](https://github.com/Gazler/githug) ⭐ 6,962 | 🐛 48 | 🌐 Shell | 📅 2026-09-14 - 通过游戏的方式来练习Git的命令行工具
+* [resume.github.com](https://github.com/resume/resume.github.com) ⭐ 62,889 | 🐛 81 | 🌐 JavaScript | 📅 2023-02-15 - 根据用户的github信息生成简历
+* [learnGitBranching](https://github.com/pcottle/learnGitBranching) ⭐ 34,381 | 🐛 57 | 🌐 JavaScript | 📅 2027-01-01 - 学习git的可视化工具
+* [git-crypt](https://github.com/AGWA/git-crypt) ⭐ 10,048 | 🐛 130 | 🌐 C++ | 📅 2025-09-24 - git加密
+* [GitHub-Dark](https://github.com/StylishThemes/GitHub-Dark) ⭐ 10,035 | 🐛 15 | 🌐 CSS | 📅 2026-12-01 - 黑色的GitHub网站风格
+* [gitfiti](https://github.com/gelstudios/gitfiti) ⭐ 8,447 | 🐛 20 | 🌐 Python | 📅 2024-10-28 - 滥用github提交历史
+* [gitalk](https://github.com/gitalk/gitalk) ⭐ 7,146 | 🐛 142 | 🌐 TypeScript | 📅 2026-12-16 - Gitalk 是一个基于 Github Issue 和 Preact 开发的评论插件。
+* [githug](https://github.com/Gazler/githug) ⭐ 6,963 | 🐛 48 | 🌐 Shell | 📅 2026-09-14 - 通过游戏的方式来练习Git的命令行工具
 * [github-corners](https://github.com/tholman/github-corners) ⭐ 5,004 | 🐛 18 | 🌐 HTML | 📅 2025-01-01 - 显示 "Fork me on GitHub"
 * [go-git](https://github.com/src-d/go-git) ⚠️ Archived- 通过go来从git服务器读取仓库
-* [lolcommits](https://github.com/mroth/lolcommits) ⭐ 4,819 | 🐛 39 | 🌐 Ruby | 📅 2026-10-29 - 每次提交Git都自拍一张
-* [GitHub Archive](https://github.com/igrigorik/githubarchive.org) ⭐ 3,106 | 🐛 40 | 🌐 Ruby | 📅 2025-05-25 - GitHub Archive 是一个记录GitHub时间线的项目
-* [github-cards](https://github.com/lepture/github-cards) ⭐ 2,143 | 🐛 32 | 🌐 HTML | 📅 2025-02-10 - GitHub Cards 用来展示你的简介
+* [lolcommits](https://github.com/mroth/lolcommits) ⭐ 4,817 | 🐛 39 | 🌐 Ruby | 📅 2026-12-29 - 每次提交Git都自拍一张
+* [GitHub Archive](https://github.com/igrigorik/githubarchive.org) ⭐ 3,126 | 🐛 42 | 🌐 Ruby | 📅 2025-05-25 - GitHub Archive 是一个记录GitHub时间线的项目
+* [github-cards](https://github.com/lepture/github-cards) ⭐ 2,145 | 🐛 32 | 🌐 HTML | 📅 2025-02-10 - GitHub Cards 用来展示你的简介
 * [GSIL](https://github.com/FeeiCN/GSIL) ⚠️ Archived - 实时（15分钟内）的发现Github上泄露的信息
-* [github-awards](https://github.com/vdaubry/github-awards) ⭐ 1,576 | 🐛 102 | 🌐 Ruby | 📅 2023-01-03 - 发现你GitHub的排名
-* [greenhat](https://github.com/4148/greenhat) ⭐ 1,549 | 🐛 10 | 🌐 Python | 📅 2024-03-30 - 一个让GitHub全绿的“旁门左道”的东西。
-* [github-contributions](https://github.com/IonicaBizau/github-contributions) ⭐ 1,333 | 🐛 3 | 🌐 HTML | 📅 2025-02-13 - 可以让你的 github 提交日历排出有趣的图案
+* [github-awards](https://github.com/vdaubry/github-awards) ⭐ 1,574 | 🐛 102 | 🌐 Ruby | 📅 2023-01-03 - 发现你GitHub的排名
+* [greenhat](https://github.com/4148/greenhat) ⭐ 1,548 | 🐛 10 | 🌐 Python | 📅 2024-03-30 - 一个让GitHub全绿的“旁门左道”的东西。
+* [github-contributions](https://github.com/IonicaBizau/github-contributions) ⭐ 1,334 | 🐛 0 | 🌐 HTML | 📅 2026-12-08 - 可以让你的 github 提交日历排出有趣的图案
 * [githut](https://github.com/littleark/githut) ⭐ 1,282 | 🐛 14 | 🌐 HTML | 📅 2022-02-02 - 可视化了GitHub Archive的数据，网站链接，<http://githut.info/>
+* [github-selfies](https://github.com/thieman/github-selfies) ⭐ 1,205 | 🐛 14 | 🌐 JavaScript | 📅 2020-07-11 - Github Selfies 可以在你 Github 的需求和贡献上加上你的自拍照。
 * [badges](https://github.com/boennemann/badges) ⭐ 1,200 | 🐛 9 | 🌐 CoffeeScript | 📅 2019-04-05 - 收集GitHub上readme页显示的与javascript有关的各种徽章
-* [github-selfies](https://github.com/thieman/github-selfies) ⭐ 1,199 | 🐛 13 | 🌐 JavaScript | 📅 2020-07-11 - Github Selfies 可以在你 Github 的需求和贡献上加上你的自拍照。
-* [css3-github-buttons](https://github.com/necolas/css3-github-buttons) ⭐ 1,101 | 🐛 4 | 🌐 HTML | 📅 2020-03-07 - 帮助你创建github风格的 button
+* [css3-github-buttons](https://github.com/necolas/css3-github-buttons) ⭐ 1,099 | 🐛 4 | 🌐 HTML | 📅 2020-03-07 - 帮助你创建github风格的 button
 * [micro-github](https://github.com/mxstbr/micro-github) ⭐ 718 | 🐛 3 | 🌐 JavaScript | 📅 2019-10-11 - 简单地实现GitHub授权
 * [GitHub-jQuery-Repo-Widget](https://github.com/JoelSutherland/GitHub-jQuery-Repo-Widget) ⭐ 286 | 🐛 6 | 🌐 CSS | 📅 2024-01-16 - 一个GitHub风格的挂件，方便在页面中展示GitHub项目
 * [Github](https://github.com/chenjiandongx/Github) ⭐ 262 | 🐛 2 | 🌐 Python | 📅 2017-05-07 - Github 仓库及用户分析爬虫
-* [git-changelog-lib](https://github.com/tomasbjerre/git-changelog-lib) ⭐ 218 | 🐛 0 | 🌐 Java | 📅 2026-12-02 - 解析和生成changelog，releasenotes的库
-* [Github-profile-name-writer](https://github.com/ironmaniiith/Github-profile-name-writer) ⭐ 142 | 🐛 0 | 🌐 Python | 📅 2017-06-13 - 把github提交历史变成你的名字
+* [git-changelog-lib](https://github.com/tomasbjerre/git-changelog-lib) ⭐ 217 | 🐛 1 | 🌐 Java | 📅 2026-12-30 - 解析和生成changelog，releasenotes的库
+* [Github-profile-name-writer](https://github.com/ironmaniiith/Github-profile-name-writer) ⭐ 143 | 🐛 0 | 🌐 Python | 📅 2017-06-13 - 把github提交历史变成你的名字
 * [is-github-down](https://github.com/sindresorhus/is-github-down) ⭐ 133 | 🐛 0 | 🌐 JavaScript | 📅 2021-10-17 - 检查github有没有down机
 * [ohmyrepo](https://github.com/no13bus/ohmyrepo) ⭐ 126 | 🐛 0 | 🌐 Python | 📅 2022-06-13 - 一个 GitHub 仓库分析工具
 * [github-gists](https://github.com/kevva/github-gists) ⭐ 45 | 🐛 0 | 🌐 JavaScript | 📅 2016-09-12 - 拿到一个GitHub用户的所有gist
@@ -337,21 +338,21 @@
 
 #### 库
 
-* [go-github](https://github.com/google/go-github) ⭐ 11,353 | 🐛 31 | 🌐 Go | 📅 2026-12-01 -Go实现的GitHub API库
-* [libgit2](https://github.com/libgit2/libgit2) ⭐ 10,662 | 🐛 631 | 🌐 C | 📅 2026-11-29 - Git核心库，通过它可以写一个自己的git应用。
-* [PyGithub](https://github.com/PyGithub/PyGithub) ⭐ 7,826 | 🐛 416 | 🌐 Python | 📅 2026-12-02 - Python的GitHub API封装库
-* [PyGithub](https://github.com/PyGithub/PyGithub) ⭐ 7,826 | 🐛 416 | 🌐 Python | 📅 2026-12-02 - GitHub API v3的python接口
-* [github - Haskell](https://github.com/PyGithub/PyGithub) ⭐ 7,826 | 🐛 416 | 🌐 Python | 📅 2026-12-02 - GitHub API 的Haskell接口
+* [go-github](https://github.com/google/go-github) ⭐ 11,359 | 🐛 0 | 🌐 Go | 📅 2027-01-01 -Go实现的GitHub API库
+* [libgit2](https://github.com/libgit2/libgit2) ⭐ 10,684 | 🐛 705 | 🌐 C | 📅 2027-01-01 - Git核心库，通过它可以写一个自己的git应用。
+* [PyGithub](https://github.com/PyGithub/PyGithub) ⭐ 7,826 | 🐛 451 | 🌐 Python | 📅 2026-12-18 - Python的GitHub API封装库
+* [PyGithub](https://github.com/PyGithub/PyGithub) ⭐ 7,826 | 🐛 451 | 🌐 Python | 📅 2026-12-18 - GitHub API v3的python接口
+* [github - Haskell](https://github.com/PyGithub/PyGithub) ⭐ 7,826 | 🐛 451 | 🌐 Python | 📅 2026-12-18 - GitHub API 的Haskell接口
 * [nodegit](https://github.com/nodegit/nodegit) ⚠️ Archived - git的node实现
-* [github - michael](https://github.com/michael/github) ⭐ 3,772 | 🐛 218 | 🌐 JavaScript | 📅 2022-09-04 - JavaScript写的GitHub API的封装库
-* [libgit2sharp](https://github.com/libgit2/libgit2sharp) ⭐ 3,475 | 🐛 463 | 🌐 C# | 📅 2026-07-23 - .Net实现的git
-* [php-github-api](https://github.com/KnpLabs/php-github-api) ⭐ 2,203 | 🐛 49 | 🌐 PHP | 📅 2026-10-26 - php的github api
-* [pygit2](https://github.com/libgit2/pygit2) ⭐ 1,737 | 🐛 190 | 🌐 Python | 📅 2026-12-02 - libgit2的python版
-* [node-gitlab](https://github.com/node-gitlab/node-gitlab) ⭐ 1,733 | 🐛 38 | 🌐 TypeScript | 📅 2026-11-21 - gitlab的node api
-* [git.js](https://github.com/danlucraft/git.js) ⭐ 1,303 | 🐛 6 | 🌐 JavaScript | 📅 2019-02-28 - git的js实现
-* [github3.py](https://github.com/sigmavirus24/github3.py) ⭐ 1,261 | 🐛 74 | 🌐 Python | 📅 2026-11-16 - GitHub API v3的python接口
-* [ruby-github](https://github.com/peter-murach/github) ⭐ 1,207 | 🐛 29 | 🌐 Ruby | 📅 2023-05-13 -Ruby实现的GitHub API库
-* [SwiftGit2](https://github.com/SwiftGit2/SwiftGit2) ⭐ 704 | 🐛 50 | 🌐 Swift | 📅 2025-11-24 - Swift编写的git实现
+* [github - michael](https://github.com/michael/github) ⭐ 3,784 | 🐛 218 | 🌐 JavaScript | 📅 2022-09-04 - JavaScript写的GitHub API的封装库
+* [libgit2sharp](https://github.com/libgit2/libgit2sharp) ⭐ 3,483 | 🐛 461 | 🌐 C# | 📅 2026-07-23 - .Net实现的git
+* [php-github-api](https://github.com/KnpLabs/php-github-api) ⭐ 2,200 | 🐛 43 | 🌐 PHP | 📅 2026-12-25 - php的github api
+* [pygit2](https://github.com/libgit2/pygit2) ⭐ 1,740 | 🐛 171 | 🌐 Python | 📅 2027-01-01 - libgit2的python版
+* [node-gitlab](https://github.com/node-gitlab/node-gitlab) ⭐ 1,735 | 🐛 35 | 🌐 TypeScript | 📅 2026-12-29 - gitlab的node api
+* [git.js](https://github.com/danlucraft/git.js) ⭐ 1,301 | 🐛 6 | 🌐 JavaScript | 📅 2019-02-28 - git的js实现
+* [github3.py](https://github.com/sigmavirus24/github3.py) ⭐ 1,263 | 🐛 77 | 🌐 Python | 📅 2026-12-21 - GitHub API v3的python接口
+* [ruby-github](https://github.com/peter-murach/github) ⭐ 1,209 | 🐛 28 | 🌐 Ruby | 📅 2023-05-13 -Ruby实现的GitHub API库
+* [SwiftGit2](https://github.com/SwiftGit2/SwiftGit2) ⭐ 705 | 🐛 51 | 🌐 Swift | 📅 2025-11-24 - Swift编写的git实现
 * [GitSharp](https://github.com/henon/GitSharp) ⭐ 665 | 🐛 0 | 🌐 C# | 📅 2020-11-02 - .Net实现的git
 * [gitkit-js](https://github.com/SamyPesse/gitkit-js) ⭐ 604 | 🐛 12 | 🌐 JavaScript | 📅 2018-01-26 - gitkit-js，SamyPesse开源的git的javascript实现，包含一系列API,可以管理git仓库，包括读文件，commit， clone，push，fetch等，可以工作在浏览器和node.js上
 * [Gift](https://github.com/modocache/Gift) ⭐ 252 | 🐛 14 | 🌐 Swift | 📅 2016-09-13 - 通过Swift绑定libgit2，通过它你可以clone一个仓库，查看commit，提交等。
@@ -371,12 +372,12 @@
 
 ### 其他的awesome
 
-* [github-cheat-sheet](https://github.com/tiimgreen/github-cheat-sheet) ⭐ 60,755 | 🐛 51 | 📅 2024-04-15 -一些酷酷的Git和GitHub功能收集
-* [awesome-browser-extensions-for-github](https://github.com/stefanbuck/awesome-browser-extensions-for-github) ⭐ 3,334 | 🐛 36 | 🌐 JavaScript | 📅 2024-08-18 -GitHub浏览器扩展收集列表
-* [awesome-github-templates](https://github.com/devspace/awesome-github-templates) ⭐ 2,329 | 🐛 12 | 📅 2023-07-03 - github issue 和 pull request的模版列表
-* [awesome-github](https://github.com/phillipadsmith/awesome-github) ⭐ 978 | 🐛 13 | 📅 2024-03-04 -[phillipadsmith](https://github.com/phillipadsmith)的awesome-github
-* [awesome-github](https://github.com/Kikobeats/awesome-github) ⭐ 702 | 🐛 3 | 📅 2021-02-13
-* [awesome-jekyll](https://github.com/planetjekyll/awesome-jekyll) ⭐ 591 | 🐛 0 | 📅 2026-10-30
+* [github-cheat-sheet](https://github.com/tiimgreen/github-cheat-sheet) ⭐ 61,367 | 🐛 52 | 📅 2024-04-15 -一些酷酷的Git和GitHub功能收集
+* [awesome-browser-extensions-for-github](https://github.com/stefanbuck/awesome-browser-extensions-for-github) ⭐ 3,342 | 🐛 42 | 🌐 JavaScript | 📅 2024-08-18 -GitHub浏览器扩展收集列表
+* [awesome-github-templates](https://github.com/devspace/awesome-github-templates) ⭐ 2,339 | 🐛 12 | 📅 2023-07-03 - github issue 和 pull request的模版列表
+* [awesome-github](https://github.com/phillipadsmith/awesome-github) ⭐ 979 | 🐛 15 | 📅 2024-03-04 -[phillipadsmith](https://github.com/phillipadsmith)的awesome-github
+* [awesome-github](https://github.com/Kikobeats/awesome-github) ⭐ 701 | 🐛 4 | 📅 2021-02-13
+* [awesome-jekyll](https://github.com/planetjekyll/awesome-jekyll) ⭐ 590 | 🐛 2 | 📅 2026-12-25
 * [Make timeline in rightside longer](https://github.com/pierreneter/make-color-for-profile-rightside)
 
 ### Contributing
@@ -397,4 +398,4 @@ copyright (c) 2016 coderyi.all rights reserved.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-02._
